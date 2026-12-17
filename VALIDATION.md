@@ -2,6 +2,14 @@
 
 This preview has been checked on the development Apple silicon Mac running macOS 27.2. A successful build is not a claim that every supported Mac or first-download security flow has been tested.
 
+## 0.7.0
+
+- 345 unit tests pass. New ones cover the chat context and its summary, links and sources, web requests, routines, the secretary's changes and Undo, Horizon's read-only tools, and the Day Summary.
+- Updating from the published 0.6.1, with invented data in a separate copy: it found 0.7.0 on a local server, verified the signature, replaced itself and reopened; every task, habit, goal, list, journal page and study stretch was still there.
+- With Codex and invented data: chat, several messages answered together, web answers with sources, a followed topic, and place links. Claude Code was not tried again for this version beyond its command lines in unit tests.
+- **Correction:** the app files of 0.1.0 to 0.6.1 contain the developer's home folder path in their debug symbols, which the earlier scan missed. It exposes nothing about users or their data. 0.7.0 ships without those symbols, and the release script now stops if a path is found.
+- Two-finger swipes in the journal were not tested with a real trackpad by the packager.
+
 ## Public-Packaging Checks (0.5.0)
 
 - Optimized Universal build with native `arm64` and `x86_64` slices and a macOS 15.0 minimum target. The bundle contains the app, the small `horizon-mcp` helper, the icon, the asset catalog, and English/Chinese strings; it links only Apple system frameworks.
@@ -46,5 +54,7 @@ On the development Mac with the developer's own data and Claude Code: chat, task
 - No iCloud sync between Macs, iPhone app, or Apple Reminders integration. Data is not independently encrypted. Force quitting can lose the most recent change.
 
 ## 中文摘要
+
+**0.7.0：**345 个单元测试通过。用虚构数据在独立副本里，从已发布的 0.6.1 实测应用内更新到 0.7.0，任务、习惯、目标、清单、日记和学习记录都在。用 Codex 实测了聊天、连发消息、带来源的联网回答、关注和地点链接；Claude Code 这一版只用单元测试检查了命令行。**更正：**0.1.0 到 0.6.1 的应用文件在调试符号里带有开发者本机的文件夹路径，之前的扫描没有发现；它不涉及任何用户或用户数据。0.7.0 已去掉这些符号，发布脚本以后发现路径就会停止。打包时没有用真实触控板测试日记的双指滑动。
 
 0.5.0 在开发用 Apple 芯片 Mac（macOS 27.2）上检查：通用构建（含 `horizon-mcp` 小助手），临时签名与加固运行时有效，权限只有日历、Apple 事件和麦克风，不使用沙盒、不含调试权限，签名要求与此前相同，日历权限会保留；解压后签名有效。对应用包所有文件的字符串和公开文档做了扫描，没有发现本机路径、账户名、邮箱，也没有开发者自己的任务、目标、清单或秘书记忆内容；截图来自发布版本和内存中的虚构数据，日历和秘书均关闭。217 个单元测试全部通过，新增覆盖日记（格式、保存、标记、备份、回顾）、秘书读日记的范围和开关、聊天记录 90 天归档后删除；从已发布的 0.4.1 实测应用内更新到 0.5.0，资料保留、日记正常，新增覆盖秘书按界面语言回答、秘书的命令行参数、请求内容、记忆、主动消息限制、**新安装默认关闭且关闭时不发送任何内容**、随手记归档、消息保留、更新签名（伪造签名会被拒绝）、回顾统计、快捷键短按/长按和键盘操作等。在独立测试副本中实测了完整的应用内更新（下载、验签、替换、重新打开），以及伪造签名被拒绝并在侧栏说明原因；还实测了新安装时秘书默认关闭。开发者本机用真实资料和 Claude Code 实测了聊天、读任务、主动消息、随手记归档、带上选中内容和从 0.3.0 沙盒迁移资料。尚未实测：Intel 真机、旧系统、全新 Mac 首次安装、真实语音输入、回顾图表的真实鼠标悬停；Codex 检查得比 Claude Code 少；AI 回答的质量取决于模型，可能出错。

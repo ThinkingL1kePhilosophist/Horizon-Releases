@@ -7,7 +7,7 @@
 <p align="center">Your tasks, goals, habits, and Apple Calendar in one calm Mac app, plus a secretary that reads them, tells you what to do first, files what you jot down, and nudges you before things slip. It runs on <strong>your own</strong> Claude Code or Codex, with your own subscription.</p>
 
 <p align="center">
-  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip"><strong>Download for Mac</strong></a> |
+  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.7.0/Horizon-0.7.0-macOS-universal.zip"><strong>Download for Mac</strong></a> |
   <a href="#meet-your-secretary">The secretary</a> |
   <a href="#set-it-up-in-two-minutes">Set up AI</a> |
   <a href="#the-planner-underneath">Planner features</a> |
@@ -17,7 +17,7 @@
 
 <p align="center"><img src="images/secretary-chat-en.jpg" width="900" alt="Asking the secretary what to focus on this evening; it answers from the day's tasks, deadlines, and habits, with a button to add a task to My Day"></p>
 
-<p align="center"><sub>A real answer from the secretary (Claude Code, Sonnet) about invented sample tasks.</sub></p>
+<p align="center"><sub>A real answer from the secretary (Claude Code, Sonnet) about invented sample tasks. Pictured in 0.4; since 0.7 the secretary has a page of its own at the top of the sidebar.</sub></p>
 
 ---
 
@@ -27,14 +27,17 @@ Most to-do apps hold your list. Horizon's secretary **reads it, together with yo
 
 | | What it does for you |
 | --- | --- |
-| **“What should I do first?”** | Ask in plain words. It answers from your actual tasks, deadlines, time blocks, streaks, and calendar, and suggests one clear order. Answers come as cards with buttons (add to My Day, set a reminder, move to a list, mark done) that change nothing until you click. You can send screenshots too. |
+| **“What should I do first?”** | Ask in plain words. It answers from your actual tasks, deadlines, time blocks, streaks, and calendar, and suggests one clear order. It looks through Horizon for what it needs before answering. You can send several messages in a row, and screenshots too. |
+| **Makes the change for you** | “Move the report to Friday” is done at once, with Undo. What it thinks of itself comes as a card showing the exact change, and waits for your Confirm. |
+| **Looks things up** | Questions that need current information are searched on the web, with the sources listed under the answer. Ask it to follow a topic, and it tells you when there is news. |
+| **Runs routines** | “Every Sunday at 9 pm, help me look back on the week.” It does it at that time, for as long as you like. |
 | **Understands each task** | **Look at this** in a task reads its notes, steps, and attachments (PDFs, images, links), then tells you how important it is and why, the real deadline and requirements with where it found them, the next step, and steps when the task needs a plan. |
 | **Speaks up before things slip** | A morning brief, a reminder when something important is close, a question when a task looks stuck, a word of encouragement on a long streak. You set how often (never to up to 6 a day), quiet hours, and tone; it decides what's worth saying. If it said it would keep an eye on something, it reminds you. |
 | **Files what you jot down** | Press ⌃⌥N anywhere and type, or hold ⌃⌥V and speak. It's saved as a task at once, then the secretary files it: a task with the right date and category, an item on a list, a new goal, or something to remember about you. Bring along the selected text, mail, or web page from the app you're in. |
 | **Remembers and learns** | It keeps short memories about you (your term, your routine, how you like things) and builds on your “About me”. Thumbs up or down on any message; every three days it rewrites a short set of working rules from your feedback, which you can read and edit. |
 | **Sorts the pile** | In All Tasks grouped by category, **Sort with Secretary** puts tasks into categories such as homework, exams, meetings, applications. |
 
-**It suggests; you decide.** Nothing in your list changes without your click, except filing quick captures, which you can turn off.
+**You stay in charge.** It changes your list on its own only when you ask for the change in the chat, and when it files a quick capture (which you can turn off). Both can be undone. Anything else waits for your click.
 
 ## Set It Up in Two Minutes
 
@@ -45,11 +48,11 @@ Horizon has **no AI service of its own, no API keys, and no AI subscription to b
 | [Claude Code](https://github.com/anthropics/claude-code) | A Claude plan that includes Claude Code | `brew install --cask claude-code` | `claude auth login` |
 | [Codex](https://github.com/openai/codex) | A ChatGPT plan that includes Codex | `brew install --cask codex` | `codex login` |
 
-Then click the person icon at the top right of Horizon (or open **Settings → Secretary**), choose **Turn On**, pick the tool and model, and click **Test**. Horizon shows whether each tool is installed and signed in. Requests count against your own plan's usage; Horizon never sees your sign-in. Turn on **Open Horizon at login** so the secretary can reach you without you opening the app first.
+Then open **Secretary** at the top of the sidebar (or **Settings → Secretary**), choose **Turn On**, pick the tool and model, and click **Test**. Horizon shows whether each tool is installed and signed in. Requests count against your own plan's usage; Horizon never sees your sign-in. Turn on **Open Horizon at login** so the secretary can reach you without you opening the app first.
 
 The secretary is **off until you turn it on**, and everything else in Horizon works without it.
 
-**What leaves your Mac:** while the secretary is on, each request sends what that job needs to Anthropic (Claude Code) or OpenAI (Codex) through the tool you chose: the relevant tasks with their notes, steps, and attached text or pictures; your lists, goals, categories, and habits; your Apple Calendar events (if connected) from a year back to two years ahead; your “About me”; the secretary's memories; recent chat messages; one line on your study time (today, this week, and the three things you studied most; see [Study](#study)); and, only when you ask about your days or write a look back, the journal pages that question needs (see [Journal](#journal)). Their terms and privacy policies apply. Horizon runs the tool with its own tools, plug-ins (MCP servers), and saved sessions turned off. Turn the secretary off at any time and nothing more is sent. Details: [Privacy](PRIVACY.md).
+**What leaves your Mac:** while the secretary is on, each request sends what that job needs to Anthropic (Claude Code) or OpenAI (Codex) through the tool you chose: the relevant tasks with their notes, steps, and attached text or pictures; your lists, goals, categories, and habits; your Apple Calendar events (if connected) from a year back to two years ahead; your “About me”; the secretary's memories; recent chat messages; one line on your study time (today, this week, and the three things you studied most; see [Study](#study)); and, only when you ask about your days or write a look back, the journal pages that question needs (see [Journal](#journal)). Their terms and privacy policies apply. To answer, it may also look up more of your tasks, study time and chat in Horizon, read-only. A web search carries only the question or the topic you asked it to follow. Horizon runs the tool with its own tools (except web search, for those), plug-ins (other MCP servers), and saved sessions turned off. Turn the secretary off at any time and nothing more is sent. Details: [Privacy](PRIVACY.md).
 
 **Already live in Claude Code or Codex?** Settings → Secretary → **Add to Claude Code / Add to Codex** lets those tools, when *you* use them in Terminal, look at your Horizon tasks and make the changes you ask for.
 
@@ -58,7 +61,9 @@ The secretary is **off until you turn it on**, and everything else in Horizon wo
 A page for each day, kept apart from your tasks: you write, Horizon doesn't fill it in.
 
 - **Write freely** with bold, italic, underline, strikethrough and text sizes, using the Mac's own shortcuts (⌘B, ⌘I, ⌘U, ⇧⌘X, ⌘+ / ⌘−). Saved as you type.
-- **Mark the day** with one tap in the circle beside the date: how it went (done, halfway, missed, and five arrows from way up to way down), feelings (24 emoji), what the day held, and moments. Marks draw themselves in.
+- **Mark the day** with one tap in the circle beside the date: how it went (done, halfway, missed, and five arrows from way up to way down), feelings (40 emoji), what the day held, and moments. Marks draw themselves in.
+- **Day Summary:** what you studied that day, for how long and how it felt, and the tasks you finished, with arrows to the day before or after. Swipe sideways with two fingers to change days. A day's mark can change until 3 am the next day.
+- **Star** the days that matter.
 - **See the month:** a dot under every day you wrote (or its mark), click to open it.
 - **Look back** at a week or a month: each day's mark in a row, days written, the marks that came up most, and, if you ask, a short look back from the secretary.
 - **Ask the secretary about your days** in the chat (“how was last week?”, “when did I last go to the library?”). It reads only the pages that question needs, and you can stop it from reading the journal at all, right from the journal's own settings.
@@ -80,9 +85,10 @@ A timer for focused study, tied to your tasks.
 
 - **Count down or count up.** Start from the Study page or from any task (“Start Studying”). Switch either way mid-stretch: counting up keeps what you've done; counting down asks how long (hours and minutes) and keeps the total.
 - **A ring that tells the time at a glance.** Each hour counting up is a lap in its own color, laid over the lap before. A floating timer stays on top of other windows if you lock it.
+- **Focus mode:** the dial fills the page, with only Pause and End. The menu bar shows the time while you study.
 - **Breaks that call you back:** a break length of your own; when it's over, the Dock icon bounces once or until you're back.
 - **Stays honest:** pauses on its own when the screen locks, the Mac sleeps, or you've been away a while (you choose how long).
-- **A daily goal and a streak**, a month calendar shaded by time studied, and a mark for how each stretch felt.
+- **A daily goal and a streak**, a month calendar shaded by time studied, and marks and a few words for how each stretch went.
 - **Tasks stay where they belong:** a task without a date isn't added to My Day just because you studied it, and “Decide Later” after a stretch leaves it as it was.
 
 <p align="center"><img src="images/study-en.jpg" width="900" alt="The Study page counting up on a task: the second lap of the ring in rose over the first in blue, with Break, Pause, End and Count Down, and the month's study calendar below"></p>
@@ -133,13 +139,13 @@ The secretary works on top of a complete, fast, native to-do app that is pleasan
 
 </details>
 
-All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat and the journal look back are real answers to that sample data. The Study and Review screenshots are from 0.6.0; the task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
+All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat and the journal look back are real answers to that sample data. The Study and Review screenshots are from 0.6.0 and the secretary and journal ones are older, so 0.7 looks a little different there; the task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
 
 ## Install
 
-**0.6.1 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
+**0.7.0 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
 
-1. Download [Horizon-0.6.1-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.6.1/Horizon-0.6.1-macOS-universal.zip) from the [latest release](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
+1. Download [Horizon-0.7.0-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.7.0/Horizon-0.7.0-macOS-universal.zip) from the [latest release](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
 2. Unzip it and move `Horizon.app` into Applications (in-app updates need it there).
 3. Open it. Horizon is ad-hoc signed, without Developer ID or Apple notarization, so macOS may block the first launch. If you trust the download, use only the manual exception in [Apple's instructions](https://support.apple.com/en-us/102445). If macOS says the app is damaged or will harm your computer, stop and report it. Do not disable system security checks.
 4. Horizon asks once for notifications (reminders). Calendar, microphone, and reading other apps' selections are asked for only when you first use them. All optional.
@@ -163,7 +169,7 @@ All screenshots use invented, in-memory sample data with Apple Calendar turned o
 
 ## Your Data Stays on Your Mac
 
-Tasks, goals, habits, attachments, the secretary's chat and memories, and backups are stored locally in `~/Library/Application Support/Horizon/`. There is no Horizon account, advertising, analytics, or cloud sync. Horizon itself only contacts GitHub, to check for updates once a day (switchable) and download one you choose. Data leaves your Mac only through features you turn on: the AI secretary (through your own tool, to Anthropic or OpenAI), Apple Calendar (synced by your calendar provider), and voice capture when your language can't be recognized on the Mac (Apple's speech service). See [Privacy](PRIVACY.md) and [Security](SECURITY.md).
+Tasks, goals, habits, attachments, the secretary's chat and memories, and backups are stored locally in `~/Library/Application Support/Horizon/`. There is no Horizon account, advertising, analytics, or cloud sync. Horizon itself contacts GitHub, to check for updates once a day (switchable) and download one you choose; a web page, when you attach its link to a task; and the sites listed as sources in the chat, to show their icons. Data leaves your Mac only through features you turn on: the AI secretary (through your own tool, to Anthropic or OpenAI), Apple Calendar (synced by your calendar provider), and voice capture when your language can't be recognized on the Mac (Apple's speech service). See [Privacy](PRIVACY.md) and [Security](SECURITY.md).
 
 ## Limits and Feedback
 

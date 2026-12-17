@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.7.0 — A secretary that looks things up
+
+- **Secretary, its own page** at the top of the sidebar, with the count of new messages.
+- **It looks things up:** in Horizon before answering (tasks, lists, goals, study time, earlier chat), and on the web when a question needs current information. Sources are listed under the message with each site's icon; links open in your browser. Asked where a place is, it adds a Maps link.
+- **It makes the changes you ask for**, at once and with Undo: dates, reminders, repeats, notes, renames, deletes and more. Its own ideas come as a card with the exact change, to confirm.
+- **Follows and routines:** ask it to keep an eye on a topic, or to do something at a set time (“every Sunday at 9 pm, help me look back on the week”).
+- **A more natural chat:** send several messages and get one answer; when an answer takes a while, it may say so first. It remembers what it sent you, and folds older chat into a summary (Settings → Secretary → Chat Memory).
+- **Reasoning: Automatic.** Quick replies think less, planning thinks more. You can still pick a level.
+- **Journal:** Day Summary with what you studied and finished that day; 16 more faces; a star for important days; swipe sideways with two fingers to change days. A day's mark can change until 3 am the next day, then stays. The cursor keeps the height of the letters.
+- **Study:** a focus mode that fills the page; the time in the menu bar; pick or change the task while timing; marks and a few words on how each stretch went. A stretch left running overnight stays on its own day.
+- **Privacy:** the secretary's web searches and the icons of source sites are new network requests; see [Privacy](PRIVACY.md). The app files no longer contain the developer's folder path.
+
+中文：**秘书**在左侧栏最上面有了自己的页面。回答前会先在 Horizon 里查，需要最新信息时上网查，来源列在消息下面，问地点会附地图链接；你要的改动它直接做好，可以撤销，它自己想到的改动做成卡片等你确认；可以让它关注某个主题，或按时做例行的事；可以连发几条消息一起回答，回答要等时可能先说一句；它记得自己发过什么，较早的聊天会压缩成摘要；推理新增“自动”。**日记**新增当天总结、16 个新表情、重要日子的星标和双指左右滑换天；当天的标记到第二天凌晨 3 点前可改；光标高度和文字一致。**学习**新增铺满整页的专注模式、菜单栏显示时间、计时中可选或换任务、每段学习的标记和感受；忘了结束的计时留在当天。**隐私**：秘书上网搜索和来源网站的图标是新增的网络请求，见[隐私说明](PRIVACY.md)；应用文件不再含有开发者本机的文件夹路径。
+
 ## 0.6.1 — New address
 
 - The project moved to [github.com/ThinkingL1kePhilosophist/Horizon-Releases](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases). Horizon now checks for updates there; nothing else changes. Old links still lead here for now.
