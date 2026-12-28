@@ -7,7 +7,7 @@
 <p align="center">Your tasks, goals, habits, and Apple Calendar in one calm Mac app, plus a secretary that reads them, tells you what to do first, files what you jot down, and nudges you before things slip. It runs on <strong>your own</strong> Claude Code or Codex, with your own subscription.</p>
 
 <p align="center">
-  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.7.0/Horizon-0.7.0-macOS-universal.zip"><strong>Download for Mac</strong></a> |
+  <a href="https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.8.0/Horizon-0.8.0-macOS-universal.zip"><strong>Download for Mac</strong></a> |
   <a href="#meet-your-secretary">The secretary</a> |
   <a href="#set-it-up-in-two-minutes">Set up AI</a> |
   <a href="#the-planner-underneath">Planner features</a> |
@@ -28,7 +28,7 @@ Most to-do apps hold your list. Horizon's secretary **reads it, together with yo
 | | What it does for you |
 | --- | --- |
 | **“What should I do first?”** | Ask in plain words. It answers from your actual tasks, deadlines, time blocks, streaks, and calendar, and suggests one clear order. It looks through Horizon for what it needs before answering. You can send several messages in a row, and screenshots too. |
-| **Makes the change for you** | “Move the report to Friday” is done at once, with Undo. What it thinks of itself comes as a card showing the exact change, and waits for your Confirm. |
+| **Makes the change for you** | “Move the report to Friday” is done at once, with Undo. Check a task off or open it right from the answer. What it thinks of itself comes as a card showing the exact change, and waits for your Confirm. |
 | **Looks things up** | Questions that need current information are searched on the web, with the sources listed under the answer. Ask it to follow a topic, and it tells you when there is news. |
 | **Runs routines** | “Every Sunday at 9 pm, help me look back on the week.” It does it at that time, for as long as you like. |
 | **Understands each task** | **Look at this** in a task reads its notes, steps, and attachments (PDFs, images, links), then tells you how important it is and why, the real deadline and requirements with where it found them, the next step, and steps when the task needs a plan. |
@@ -110,13 +110,13 @@ The secretary works on top of a complete, fast, native to-do app that is pleasan
 | Voice capture | ⌃⌥V. Each shortcut can be a tap or a hold, so one key combination can do both: tap to type, hold to talk. |
 | Review | Any week or month, paging back: what you finished each day (point at a day for the list), study time by day with the change on the period before, categories, goals (finished ones only in the period they were finished), and habit check-ins. Empty parts stay out of the way. |
 | Lists and categories | Your own lists (Groceries, Homework…). Group All Tasks by due date or category and drag everything into your own order. |
-| Habits | Daily, on certain weekdays, or N times a week, with streaks and an optional set time. |
+| Habits | Daily, on certain weekdays, or N times a week, with streaks and an optional set time. Archive one you've stopped, and bring it back later. |
 | Calendar | Day, week, and month views; drag tasks onto the grid to schedule them. Two-way sync with a “Horizon” calendar in Apple Calendar (optional). |
 | Search and Undo | ⌘F finds tasks, goals, habits, lists, and calendar events; ⌘Z takes back deletes, completions, moves, and check-ins. |
 | Backups and updates | An automatic backup plus one copy for each of the last 7 days; JSON export. Signed in-app updates. |
 | Journal | A page a day with formatting and marks, a month view, week or month look backs, and PDF or Markdown export (see [Journal](#journal)). |
 | Study | Count down or up on a task, breaks, a floating timer, auto-pause, a daily goal and streak (see [Study](#study)). |
-| Comfort | English or Chinese, dates as words or dates, text size 85–150%, full keyboard navigation in task lists. |
+| Comfort | Choose which pages the sidebar shows (Settings → Sidebar), English or Chinese, dates as words or dates, text size 85–150%, full keyboard navigation in task lists. |
 
 <p align="center"><img src="images/review-en.jpg" width="900" alt="Review for this week: tasks done each day, study time each day with the change on last week, and the summary cards"></p>
 
@@ -139,13 +139,13 @@ The secretary works on top of a complete, fast, native to-do app that is pleasan
 
 </details>
 
-All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat and the journal look back are real answers to that sample data. The Study and Review screenshots are from 0.6.0 and the secretary and journal ones are older, so 0.7 looks a little different there; the task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
+All screenshots use invented, in-memory sample data with Apple Calendar turned off; they contain no personal data. The secretary chat and the journal look back are real answers to that sample data. The Study and Review screenshots are from 0.6.0 and the secretary and journal ones are older, so the current version looks a little different there; the task panel, search, goals, calendar, and habits screenshots come from 0.3.0 and look the same today.
 
 ## Install
 
-**0.7.0 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
+**0.8.0 preview · macOS 15 or later · Universal (Apple silicon + Intel) · free for personal use.**
 
-1. Download [Horizon-0.7.0-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.7.0/Horizon-0.7.0-macOS-universal.zip) from the [latest release](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
+1. Download [Horizon-0.8.0-macOS-universal.zip](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/download/v0.8.0/Horizon-0.8.0-macOS-universal.zip) from the [latest release](https://github.com/ThinkingL1kePhilosophist/Horizon-Releases/releases/latest). GitHub's “Source code” archives are documentation, not the app.
 2. Unzip it and move `Horizon.app` into Applications (in-app updates need it there).
 3. Open it. Horizon is ad-hoc signed, without Developer ID or Apple notarization, so macOS may block the first launch. If you trust the download, use only the manual exception in [Apple's instructions](https://support.apple.com/en-us/102445). If macOS says the app is damaged or will harm your computer, stop and report it. Do not disable system security checks.
 4. Horizon asks once for notifications (reminders). Calendar, microphone, and reading other apps' selections are asked for only when you first use them. All optional.
@@ -161,7 +161,7 @@ All screenshots use invented, in-memory sample data with Apple Calendar turned o
 | New goal / new list | `⇧⌘N` / `⇧⌘L` |
 | Search, Undo, Redo | `⌘F`, `⌘Z`, `⇧⌘Z` |
 | Back / Forward between lists | `⌘[` / `⌘]` |
-| Sidebar lists in order | `⌘1` … `⌘8` |
+| Sidebar lists in order | `⌘1` … `⌘9` |
 | Selected task: complete / My Day / important / delete | `⌘D` / `⌘T` / `⌘I` / `⌘⌫` |
 | In a task list | `↑` `↓` move, `⇧↑` `⇧↓` pick several, `Space` complete, `Return` open |
 | Text size | `⌘+` / `⌘−` / `⌘0` |

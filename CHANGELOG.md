@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.8.0 — Your sidebar, and a lot of fixes
+
+- **Secretary:** in its messages, click the circle to complete a task and the title to open it; click empty space to fold the task away. The scroll bar sits at the window's edge.
+- **Choose your sidebar:** Settings → Sidebar. Secretary, My Day, Important, Planned and All Tasks always stay; Goals, Calendar, Habits, Review, Journal, Study and your lists are up to you. Hiding a page deletes nothing: it stays in the Go menu, and Study comes back while its timer is on.
+- **Habits:** archived ones have their own section and can be restored.
+- **Fixed, repeats:** the next task keeps its list, category and importance; one on the 31st returns to the 31st after a shorter month.
+- **Fixed, calendar:** a calendar that goes missing for a while no longer clears your tasks' dates or stops habits from syncing.
+- **Fixed, backups:** restoring stops if the copy of your current data can't be saved first; a few more task details are kept in backups.
+- **Fixed, Undo:** it takes back only what that one change altered, not what you edited since.
+- **Fixed, secretary:** one kind of answer could close the app; a task changed or deleted while it was thinking is handled; a background error no longer replaces your question's; a routine's set time or last day can be taken away by asking.
+- **Fixed, elsewhere:** dates move on by themselves after midnight; the Study page fits a narrow window; the sidebar is no longer so narrow that names are cut short; updates are looked for daily even if Horizon stays open.
+
+中文：**秘书**的消息里，点圆圈直接完成任务，点标题打开任务，点空白处收起；滚动条贴到窗口最右侧。**侧边栏自己选**（设置 → 边栏）：秘书、我的一天、重要、计划内、全部任务固定显示，其他页面和清单自己决定；隐藏不会删除内容，仍可从“前往”菜单打开，学习计时时“学习”会自动显示。**习惯**归档后可以恢复。修复：重复任务的下一次会保留清单、类别和重要标记，31 号的任务在短月之后会回到 31 号；日历暂时消失时不再清掉任务日期；恢复备份前如果存不下当前资料的副本就会停止；撤销只收回那一次的改动；秘书的一种回答可能让应用退出，等它回答时任务有变化也能正确处理；过了午夜日期会自动更新；窄窗口里学习页不再被切掉；侧边栏不再窄到截断名字；Horizon 一直开着也会每天检查更新。
+
 ## 0.7.0 — A secretary that looks things up
 
 - **Secretary, its own page** at the top of the sidebar, with the count of new messages.

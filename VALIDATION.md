@@ -2,6 +2,14 @@
 
 This preview has been checked on the development Apple silicon Mac running macOS 27.2. A successful build is not a claim that every supported Mac or first-download security flow has been tested.
 
+## 0.8.0
+
+- 362 unit tests pass. New ones cover the ends of weeks and months, times after midnight, repeats, undoing one change without taking later ones with it, and tasks changed or deleted while the secretary is busy.
+- Updating from the published 0.7.0 download, with invented data in a separate copy: it found 0.8.0 on a local server, verified the signature, replaced itself and reopened; every task, step, habit, goal, list, journal page and study stretch was still there.
+- By hand in a separate copy: completing and opening tasks from the secretary's messages, the sidebar choices, archiving habits, the month calendar, and the Study page in wide and narrow windows.
+- Not tried with a live AI answer for this version, or against a real calendar being removed; both are covered by reading the code and, where possible, unit tests.
+- Known limit: traveling across time zones can move a date without a time by a day.
+
 ## 0.7.0
 
 - 345 unit tests pass. New ones cover the chat context and its summary, links and sources, web requests, routines, the secretary's changes and Undo, Horizon's read-only tools, and the Day Summary.
@@ -54,6 +62,8 @@ On the development Mac with the developer's own data and Claude Code: chat, task
 - No iCloud sync between Macs, iPhone app, or Apple Reminders integration. Data is not independently encrypted. Force quitting can lose the most recent change.
 
 ## 中文摘要
+
+**0.8.0：**362 个单元测试通过。用虚构数据在独立副本里，从已发布的 0.7.0 实测应用内更新到 0.8.0，任务、步骤、习惯、目标、清单、日记和学习记录都在；手动检查了在秘书消息里勾选和打开任务、侧边栏选择、习惯归档、月历和宽窄窗口里的学习页。这一版没有用真实的 AI 回答测试，也没有实测真实日历被移除的情况。已知限制：跨时区旅行时，没有时间的日期可能偏一天。
 
 **0.7.0：**345 个单元测试通过。用虚构数据在独立副本里，从已发布的 0.6.1 实测应用内更新到 0.7.0，任务、习惯、目标、清单、日记和学习记录都在。用 Codex 实测了聊天、连发消息、带来源的联网回答、关注和地点链接；Claude Code 这一版只用单元测试检查了命令行。**更正：**0.1.0 到 0.6.1 的应用文件在调试符号里带有开发者本机的文件夹路径，之前的扫描没有发现；它不涉及任何用户或用户数据。0.7.0 已去掉这些符号，发布脚本以后发现路径就会停止。打包时没有用真实触控板测试日记的双指滑动。
 
